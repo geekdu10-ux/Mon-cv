@@ -3,7 +3,20 @@
     font-family: Raleway ,sans-serif;
     src: url(https://fonts.google.com/specimen/Raleway);
 }
-h1 h2 h3{
-    font-family: Lato ,sans-serif;
-    color: blue
+main{
+    font-family: Raleway ,sans-serif;
 }
+header{
+    background-color: #17aab3;
+}
+.contact{
+    color: #ffffff;
+}
+h1, h2{
+    color: white;
+}
+h3{
+    font-family: Lato ,sans-serif;
+    color: #17aab3
+}
+
