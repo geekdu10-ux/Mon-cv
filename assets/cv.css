@@ -157,6 +157,17 @@ ul li::marker{
 .star-rating::after{
     color: yellow;
 }
+.pied{
+    width: 100%;
+    height: 70px;
+    background-color: #17aab3;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+    
 
 
 
