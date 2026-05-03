@@ -3,23 +3,161 @@
     font-family: Raleway ,sans-serif;
     src: url(https://fonts.google.com/specimen/Raleway);
 }
+body{
+    max-width: 1160px;
+    margin: 0 40px 0 40px;
+    
+}
 main{
     font-family: Raleway ,sans-serif;
+    
 }
-header{
+.header{
+    display: flex;
+    align-items: center;
     background-color: #17aab3;
+    padding-bottom: 50px;
 }
-.contact{
-    color: #ffffff;
+.infos{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 250px;
+
 }
-h1, h2{
+
+.titres .infos{
+    display: flex;
+    flex-direction: column;
+    vertical-align: center;
+
+}
+.titres{
+    display: flex;
+    flex-direction: column;
+}
+ h1{
     color: white;
+    font-size: 40px;
+    margin-left: 120px;
+
 }
+
+h2{
+    color: white;
+    display: flex;
+    text-align: center;
+    margin-left: 65px;
+}
+
+.contact{
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: white;
+    justify-content: center;
+}
+
+.contact-line{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+
+}
+
+time{
+    color: #17aab3;
+    display: flex;
+    justify-content: right;
+    flex-direction: row;
+}
+.partie{
+    display: flex;
+    flex-direction: row;
+}
+.stars{
+    
+    color:#17aab3;
+
+}
+
 h3{
     font-family: Lato ,sans-serif;
     color: #17aab3
 }
-.capacités {
-    background-color: #e3e3e3;
+main{
+    display: flex;
+    flex-direction: column ;
 }
+.capacités{
+    background-color: #e3e3e3;
+    width:30%;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+
+}
+.parcours{
+    width: 70%;
+    display: flex;
+    flex: 2;
+    flex-direction: column;
+    margin: 20px;
+    
+}
+.photo{
+    margin-left: 40px;
+}
+
+
+.photo img{
+    display: flex;
+    border: 2px solid #e3e3e3 ;
+    border-radius: 90px;
+    margin: 40px;
+}
+a{
+    text-decoration: none;
+}
+a :link{
+    color: #ffffff;
+}
+.span{
+    display:flex;
+    justify-content: right;
+}
+.photo{
+    cursor: zoom-in;
+}
+.photo .profil{
+    object-fit: cover;
+    transition: 0,5s ease;
+}
+.profil :hover .profil{
+    transform: scale(1,2);
+
+}
+.profil .active .profil{
+    transform: scale(1,6);
+}
+
+ul{
+    list-style-type: square;
+
+}
+ul li::marker{
+    color: #17aab3;
+}
+.star-rating::before{
+    color: white;
+
+}
+.star-rating::after{
+    color: yellow;
+}
+
+
+
 
