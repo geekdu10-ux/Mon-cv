@@ -83,6 +83,16 @@ h2{
     color: #17aab3;
 
 }
+.position .option{
+    display: flex;
+    flex-direction: row-reverse; 
+
+}
+.star-rating{
+    display: flex;
+    flex-direction: row-reverse;
+    
+}
 
 
 time{
