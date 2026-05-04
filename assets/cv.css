@@ -69,6 +69,21 @@ h2{
     margin-bottom: 10px;
 
 }
+/*effet de survol*/
+.cv-section :hover{
+    background-color: #e3e3e3;
+}
+.cv-section:hover::before{
+    content:"";
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 10px;
+    color: #17aab3;
+
+}
+
 
 time{
     color: #17aab3;
